@@ -1,0 +1,8 @@
+photos/
+thumbnails/
+Finished/
+*.db*
+*.part
+__pycache__/
+*.7z
+*.zip
