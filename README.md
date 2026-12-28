@@ -1,28 +1,29 @@
+[README.md](https://github.com/user-attachments/files/36947439/README.md)
 # Comic Studio
 
-برنامج Windows (Python + Tkinter) لجمع وتنزيل وتنظيم القصص المصورة من:
-Multporn و AllPornComic و ILikeComix و E-Hentai.
+A Windows app (Python + Tkinter) to collect, download and organize comics from:
+Multporn, AllPornComic, ILikeComix and E-Hentai.
 
-> ⚠️ **+18 فقط.** للاستخدام الشخصي. التزم بقانون بلدك وحقوق النشر وشروط المواقع.
+> ⚠️ **18+ only.** For personal use. Follow your local laws, copyright and each site's terms.
 
-## التثبيت
-1. نزّل [Python](https://www.python.org/downloads/) 3.10 أو أحدث، وفعّل **Add to PATH**.
-2. من صفحة المشروع اكبس **Code ← Download ZIP** وفك الضغط.
-3. افتح Terminal داخل المجلد:
+## Installation
+1. Install [Python](https://www.python.org/downloads/) 3.10 or newer and tick **Add to PATH**.
+2. On the project page click **Code → Download ZIP** and extract it.
+3. Open a terminal inside the folder:
 
 ```
 pip install -r requirements.txt
 python app.py
 ```
 
-## الاستخدام
-1. الصق رابط صفحة أو تصنيف من المواقع المدعومة وخليه يجمع.
-2. بتبويب **Albums** اختار واكبس **Download album photos** أو **Choose chapters…**.
-3. تابع بتبويب **Downloads**: فيك توقف (**Pause all**) وتكمل (**Resume all**).
-4. اللي فشل بتلاقيه بـ **Failed**، وفيك تعيده أو تكبس **Mark finished**.
+## Usage
+1. Paste a page or category link from a supported site and let it collect.
+2. In the **Albums** tab, select comics and click **Download album photos** or **Choose chapters…**.
+3. Follow progress in **Downloads**. You can **Pause all** and **Resume all**.
+4. Failed comics appear in **Failed**. Retry them or click **Mark finished**.
 
-مكان الحفظ الافتراضي: `Pictures\AllPornComicStudio`.
+Default save folder: `Pictures\AllPornComicStudio`.
 
-## ملاحظات
-- إذا وصلت لحد E-Hentai بيتوقف لحاله. استنى واكبس **Resume all**.
-- لا تسحب بكثرة، مشان ما تنحظر.
+## Notes
+- If you hit the E-Hentai limit, its downloads pause. Wait, then click **Resume all**.
+- Don't download too aggressively, or you may get banned.
